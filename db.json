@@ -1,3 +1,214 @@
 {
-  "customCars": []
+  "customCars": [
+    {
+      "id": "a001",
+      "year": 2018,
+      "make": "Tesla",
+      "model": "Model S",
+      "trim": "P100D Ludicrous+",
+      "zeroTo60Mph": 2.28,
+      "notes": "Factory Ludicrous+, warm battery",
+      "source": "custom"
+    },
+    {
+      "id": "a002",
+      "year": 2021,
+      "make": "Tesla",
+      "model": "Model S",
+      "trim": "Plaid",
+      "zeroTo60Mph": 1.99,
+      "notes": "Stock, rollout included",
+      "source": "custom"
+    },
+    {
+      "id": "a003",
+      "year": 2019,
+      "make": "Nissan",
+      "model": "GT-R",
+      "trim": "Stage 2",
+      "zeroTo60Mph": 2.5,
+      "notes": "Downpipes, E85, Cobb tune",
+      "source": "custom"
+    },
+    {
+      "id": "a004",
+      "year": 2017,
+      "make": "Porsche",
+      "model": "911 Turbo S",
+      "trim": "Stage 1",
+      "zeroTo60Mph": 2.3,
+      "notes": "ECU tune, stock tires",
+      "source": "custom"
+    },
+    {
+      "id": "a005",
+      "year": 2020,
+      "make": "Audi",
+      "model": "RS7",
+      "trim": "Stage 2",
+      "zeroTo60Mph": 2.9,
+      "notes": "APR Stage 2, E85 blend",
+      "source": "custom"
+    },
+    {
+      "id": "a006",
+      "year": 2020,
+      "make": "Audi",
+      "model": "RS3",
+      "trim": "Stage 2",
+      "zeroTo60Mph": 3.1,
+      "notes": "Unitronic Stage 2+, ethanol",
+      "source": "custom"
+    },
+    {
+      "id": "a007",
+      "year": 2019,
+      "make": "BMW",
+      "model": "M5",
+      "trim": "Competition Stage 1",
+      "zeroTo60Mph": 2.7,
+      "notes": "BM3 Stage 1, AWD launch",
+      "source": "custom"
+    },
+    {
+      "id": "a008",
+      "year": 2021,
+      "make": "BMW",
+      "model": "M3",
+      "trim": "xDrive Stage 1",
+      "zeroTo60Mph": 2.8,
+      "notes": "Bootmod3 Stage 1, stock tires",
+      "source": "custom"
+    },
+    {
+      "id": "a009",
+      "year": 2018,
+      "make": "Lamborghini",
+      "model": "Huracán",
+      "trim": "LP610-4",
+      "zeroTo60Mph": 2.5,
+      "notes": "Stock AWD launch",
+      "source": "custom"
+    },
+    {
+      "id": "a010",
+      "year": 2022,
+      "make": "Porsche",
+      "model": "911",
+      "trim": "Carrera 4S Stage 1",
+      "zeroTo60Mph": 2.9,
+      "notes": "ECU tune, PDK",
+      "source": "custom"
+    },
+    {
+      "id": "a011",
+      "year": 2020,
+      "make": "Mercedes-AMG",
+      "model": "GT 63 S",
+      "trim": "Stage 1",
+      "zeroTo60Mph": 3,
+      "notes": "ECU tune, AWD",
+      "source": "custom"
+    },
+    {
+      "id": "a012",
+      "year": 2019,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "trim": "Z06",
+      "zeroTo60Mph": 2.9,
+      "notes": "Stock, warm tires",
+      "source": "custom"
+    },
+    {
+      "id": "a013",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "trim": "C8 Z06",
+      "zeroTo60Mph": 2.6,
+      "notes": "Stock, launch control",
+      "source": "custom"
+    },
+    {
+      "id": "a014",
+      "year": 2018,
+      "make": "Subaru",
+      "model": "WRX STI",
+      "trim": "Stage 2",
+      "zeroTo60Mph": 3.6,
+      "notes": "Downpipe, tune, AWD launch",
+      "source": "custom"
+    },
+    {
+      "id": "a015",
+      "year": 2021,
+      "make": "Ford",
+      "model": "Mustang",
+      "trim": "GT Stage 2",
+      "zeroTo60Mph": 3.4,
+      "notes": "E85 tune, drag radials",
+      "source": "custom"
+    },
+    {
+      "id": "a016",
+      "year": 2020,
+      "make": "Toyota",
+      "model": "GR Supra",
+      "trim": "Stage 2",
+      "zeroTo60Mph": 3.3,
+      "notes": "BM3 Stage 2, downpipe",
+      "source": "custom"
+    },
+    {
+      "id": "a017",
+      "year": 2019,
+      "make": "Audi",
+      "model": "RS5",
+      "trim": "Stage 1",
+      "zeroTo60Mph": 3.2,
+      "notes": "ECU tune, stock tires",
+      "source": "custom"
+    },
+    {
+      "id": "a018",
+      "year": 2022,
+      "make": "BMW",
+      "model": "M240i",
+      "trim": "xDrive Stage 1",
+      "zeroTo60Mph": 3.4,
+      "notes": "BM3 Stage 1, AWD",
+      "source": "custom"
+    },
+    {
+      "id": "a019",
+      "year": 2018,
+      "make": "Dodge",
+      "model": "Challenger",
+      "trim": "Hellcat",
+      "zeroTo60Mph": 3.4,
+      "notes": "Stock, street tires",
+      "source": "custom"
+    },
+    {
+      "id": "a020",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Golf R",
+      "trim": "Stage 2",
+      "zeroTo60Mph": 3.3,
+      "notes": "APR Stage 2, DSG",
+      "source": "custom"
+    },
+    {
+      "id": "cd69",
+      "year": 1,
+      "make": "1",
+      "model": "1",
+      "trim": "1",
+      "zeroTo60Mph": 1,
+      "notes": "1",
+      "source": "custom"
+    }
+  ]
 }
